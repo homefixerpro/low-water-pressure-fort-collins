@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://homefixerpro.github.io/low-water-pressure-fort-collins/sitemap.xml
